@@ -1,10 +1,12 @@
+/* Style generale */
 body {
     font-family: Arial, sans-serif;
-    background-color: #F5F5F5;
+    background-color: white;
     color: #333333;
     margin: 0;
 }
 
+/* Header & footer */
 .nav-bar,footer {
     background-color: #083c3e;
     color: white;

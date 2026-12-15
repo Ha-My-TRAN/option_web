@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html>
 
@@ -6,32 +5,75 @@
     <meta charset="UTF-8">
     <title>Page d'accueil</title>
     <link href="../css/style.css" type="text/css" rel="stylesheet">
+    <link href="../css/accueil.css" type="text/css" rel="stylesheet">
 </head>
 
 <body>
-
     <!-- Menu de navigation -->
     <header>
         <nav class="nav-bar">
             <a href="index.html">Home</a>
-
             <div class="dropdown">
                 <a href="#">Produits ▾ </a>
-
                 <div class="dropdown-content">
                     <a href="produit1.html">Produits 1</a>
                     <a href="produit2.html">Produits 2</a>
                 </div>
             </div>
-
             <a href="avis.html">Avis</a>
         </nav>
     </header>
 
     <!-- Contenu principal -->
-    <section>
-        <h1>Bienvenue sur notre site !</h1>
-        <p>Découvrez nos produits.</p>
+    <!-- About us -->
+    <section class="accueil about">
+        <h1>Qui sommes-nous ?</h1>
+        <p>
+            [Introduction]        
+        </p>
+    </section>
+
+    <!-- Notre objectif -->
+    <section class="accueil objectif">
+        <h2>Notre objectif</h2>
+        <p>
+            [Objectif]        
+        </p>
+    </section>
+
+    <!-- Nos produits -->
+    <section class="accueil">
+        <h2>Nos produits</h2>
+        <article class="produit">
+            <img src="../images/produit1_accueil.jpg" alt="produit_1" title="produit_1"/>
+            <h3>Produit 1</h3>
+            <p>
+                [Breve description]
+            </p>
+            <a href="produit1.html">En savoir plus</a>
+        </article>
+        <article class="produit">
+            <img src="../images/produit2_accueil.jpg" alt="produit_2" title="produit_2"/>
+            <h3>Produit 2</h3>
+            <p>
+                [Breve description]
+            </p>
+            <a href="produit2.html">En savoir plus</a>
+        </article>
+    </section>
+
+    <!-- Notre marché -->
+    <section class="accueil">
+        <h2>Notre marché</h2>
+        <div class="logos">
+            <img src="../images/logo1.jpg" alt="partenaire_1"/>
+            <img src="../images/logo2.jpg" alt="partenaire_2"/>
+            <img src="../images/logo3.jpg" alt="partenaire_3"/>
+            <img src="../images/logo4.jpg" alt="partenaire_4"/>
+            <img src="../images/logo5.jpg" alt="partenaire_5"/>
+            <img src="../images/logo6.jpg" alt="partenaire_6"/>
+            <img src="../images/logo7.jpg" alt="partenaire_7"/>
+        </div>
     </section>
 
     <!-- Pied de page -->

@@ -1,0 +1,79 @@
+/* Page d'accueil */
+.accueil {
+    text-align: center;
+    padding: 40px;
+}
+
+.accueil p {
+    max-width: 800px;
+    margin: auto;
+    text-align: justify;
+}
+
+.about {
+    background-color: white;
+    color: #1c484a;
+}
+
+.objectif {
+    background-color: #306568;
+    color: white;
+}
+
+.about h1, .objectif h2 {
+    max-width: 800px;
+    margin: 0 auto 20px;
+}
+
+.about h1 {
+    text-align: left;
+}
+
+.objectif h2 {
+    text-align: right;
+}
+
+/* Logos des partenaires */
+.logos {
+    overflow: auto;
+    white-space: nowrap;
+}
+
+.logos img {
+    width: 150px;
+    margin: 20px;
+}
+
+/* Presentation des produits */
+.produit {
+    display: inline-block;
+    vertical-align: top;
+    width: 40%;
+    background-color: white;
+    padding: 20px;
+    margin: 10px;
+    border: 1px solid #DDDDDD;
+}
+
+.produit img {
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+}
+
+.produit a {
+    display: inline-block;
+    background-color: #306568;
+    color: white;
+    text-decoration: none;
+    padding: 12px;
+    margin-top: 20px;
+}
+
+.produit p {
+    max-width: 80%;
+}
+
+.produit a:hover {
+    background-color: #214D50;
+}
