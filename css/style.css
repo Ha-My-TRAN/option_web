@@ -44,37 +44,8 @@ body {
     background-color:#165253;
 }
 
-    <!-- Produit --> 
 
-.produit {
-    padding: 45px;
-}
-
-
-h2 { 
-	color: #083C3E;
-    font-size: 35px;
-    font-weight: bold;
-}
-.image-produit img {
-    width: 300px;
-    float: left;
-    margin-right: 25px;
-}
-    
-
-.prix {
-    color: black;
-    font-size: 30px;
-    font-weight: bold;
-}
-
-.caracteristiques {
-    margin-top: 40px;
-}
-
-button {
-    background-color: #083C3E;
+  
     color: white;
     border: none;
     padding: 20px 15px;
