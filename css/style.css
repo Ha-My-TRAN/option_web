@@ -1,1 +1,45 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F5F5F5;
+    color: #333333;
+    margin: 0;
+}
 
+.nav-bar,footer {
+    background-color: #083c3e;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.nav-bar a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+
+.dropdown {
+    display: inline-block;
+    position: relative;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color:#1c6b6d;
+    width: 150px;
+}
+
+.dropdown-content a {
+    display: block;
+    margin: 0;
+    padding: 15px;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+.dropdown-content a:hover {
+    background-color:#165253;
+}
