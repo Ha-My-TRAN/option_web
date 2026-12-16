@@ -1,0 +1,44 @@
+/* Introduction */
+.intro-avis {
+    text-align: center;
+    background-color: #306568;
+    color: white;
+    padding: 40px;
+}
+
+/* Formulaire */
+.formulaire-avis {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+/* Style commun */
+.partie-avis {
+    background-color: white;
+    padding: 30px;
+    margin-bottom: 20px;
+    border: 1px solid #DDDDDD;
+}
+
+.partie-avis h2 {
+    color: #1c484a;
+    border-bottom: 1px solid #306568;
+    padding-bottom: 15px;
+}
+
+/* Informations personnelles */
+.partie-avis label {
+    display: block;
+    margin-top: 15px;
+}
+
+.champ {
+    width: 100%;
+    padding: 10px;
+    margin-top: 8px;
+    border: 1px solid #DDDDDD;
+    box-sizing: border-box;
+    font-family: Arial;
+    font-size: 15px;
+}
