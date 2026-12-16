@@ -1,1 +1,66 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Page d'avis</title>
+    <link href="../css/style.css" type="text/css" rel="stylesheet">
+    <link href="../css/avis.css" type="text/css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Menu de navigation -->
+    <header>
+        <nav class="nav-bar">
+            <a href="index.html">Home</a>
+            <div class="dropdown">
+                <a href="#">Produits ▾ </a>
+                <div class="dropdown-content">
+                    <a href="produit1.html">Produits 1</a>
+                    <a href="produit2.html">Produits 2</a>
+                </div>
+            </div>
+            <a href="avis.html">Avis</a>
+        </nav>
+    </header>
+
+    <!-- Contenu principal -->
+    <!-- Introduction (sous-titre) -->
+   <section class="intro-avis">
+        <h1>Votre avis compte !</h1>
+        <p>
+            Votre satisfaction est notre priorité. Aidez-nous à améliorer nos produits en partageant votre expérience.
+        </p>
+    </section>
+
+    <!-- Formulaire de satisfaction -->
+    <form class="formulaire-avis" method="post">
+        <!-- Informations personnelles -->
+        <section class="partie-avis">
+            <h2>1. Vos informations</h2>
+            <p><i>
+                Ces informations sont facultatives. Vous pouvez répondre anonymement.
+            </i></p>
+
+            <label for="nom">Nom et prénom :</label>
+            <input class="champ" type="text" name="nom" id="nom" placeholder="Votre nom et prénom">
+
+            <label for="email">Adresse e-mail :</label>
+            <input class="champ" type="email" name="email" id="email" placeholder="exemple@email.com">
+
+            <label for="telephone">Numéro de téléphone :</label>
+            <input class="champ" type="tel" name="telephone" id="telephone" placeholder="+33 x xx xx xx xx">
+
+        </section>
+    </form>
+
+    <!-- Pied de page -->
+    <footer>
+        <h2>Contacts</h2>
+        <p>E-mail : optionweb@gmail.com</p>
+        <p>Téléphone : +33xxxxxxxxx</p>
+    </footer>
+</body>
+</html>
+
 
