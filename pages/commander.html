@@ -1,1 +1,167 @@
+<!DOCTYPE html>
+<html>
 
+<head> 
+	<meta charset="UTF-8">
+    <title>Commander</title>
+    <link rel="stylesheet" href="commander.css">
+	  <link rel="stylesheet" href="../css/style.css" rel="stylesheet">
+	
+</head>
+
+
+<body>
+<form method="post" action="commander.php">
+
+    <!-- Menu de navigation -->
+    <header>
+        <nav class="nav-bar">
+            <a href="index.html">Home</a>
+            <div class="dropdown">
+                <a href="#">Produits ▾ </a>
+                <div class="dropdown-content">
+                    <a href="produit1.html">Produit 1</a>
+                    <a href="produit2.html">Produit 2</a>
+                </div>
+            </div>
+            <a href="panier.html">Commander</a>
+        </nav>
+    </header>
+
+<!--PARTIE COMMANDE CHOIX PRODUITS-->
+
+<div class="panier">
+
+		<fieldset> 
+
+				<!--PRODUIT N1-->
+				<legend>Produit 1</legend>
+
+
+					<section class=image-produit>
+						<img src="Produit.png" alt="P1">
+						<div>
+						<h3>Produit 1</h3>
+						<p>Je suis le produit je suis le produit je suis le produit</p>
+						<p class="prix">0$</p>
+						
+	
+							<details>
+							<summary>Couleurs disponibles</summary>
+							
+								<select name="couleur1">
+									<option value="Vert">Vert</option>
+									<option value="Rose">Rose</option>
+									<option value="Beige">Beige</option>
+								</select>
+							</details>
+	
+	
+							<label><b>Quantité souhaitée</b> </label>
+							<select name="qte" id="qte1">
+								<optgroup label="Quantité souhaitée">
+									<option value ="1">1</option>
+									<option value ="2">2</option>
+									<option value ="3">3</option>
+									<option value ="4">4</option>
+									<option value ="5">5</option>
+									
+							</select>
+							</div>
+					</section>
+					<button type="button">Confirmer</button>
+</fieldset>
+
+
+		<fieldset> 
+
+				<!--PRODUIT N2-->
+				<legend>Produit 2</legend>
+
+
+					<section class=image-produit>
+						<img src="Produit.png" alt="P1">
+						<div>
+						<h3>Produit 2</h3>
+						<p class="description_c">Je suis le produit je suis le produit je suis le produit</p>
+						<p class="prix">0$</p>
+						
+	
+							<details>
+							<summary>Couleurs disponibles</summary>
+							
+								<select name="couleur2">
+									<option value="Vert">Vert</option>
+									<option value="Rose">Rose</option>
+									<option value="Beige">Beige</option>
+								</select>
+							</details>
+	
+	
+							<label><b>Quantité souhaitée</b> </label>
+							<select name="qte" id="qte2">
+								<optgroup label="Quantité souhaitée">
+									<option value ="1">1</option>
+									<option value ="2">2</option>
+									<option value ="3">3</option>
+									<option value ="4">4</option>
+									<option value ="5">5</option>
+									
+							</select>
+							</div>
+					</section>
+					<button type="button">Confirmer</button>
+</fieldset>
+</div>
+
+<!--PARTIE INFOS CLIENTS-->
+
+<fieldset>
+
+<legend>Informations de livraison</legend>
+
+	<p class="infos"><i>Identité et contact</i></p>
+	<label for="pseudo">Nom</label>
+	<input type="text" placeholder="Votre nom" name="pseudo" id="pseudo"/></br>
+	
+	<label for="prenom">Prénom(s)</label>
+	<input type="text" placeholder="Votre prénom" name="prenom" id="prenom"/></br>
+	
+	<label for="email">Email</label>
+	<input type="email" placeholder ="monadresse@web.com" name="mail"id="email"/></br>
+	
+	<label for="contact">Téléphone</label>
+	<input type="contact" placeholder="06 xx xx xx xx" name="contact" id="contact"/></br>
+	
+	
+	
+	<hr> </hr>
+	
+	
+	
+	<p class="infos"><i>Lieu de livraison</i></p>
+	<label for="add">Adresse de livraison</label>
+	<input type="text" placeholder="7 rue des ProjetsWeb" name="add"id="add"/>
+	
+	<label for="code">Code postal</label>
+	<input type="text" placeholder="00000" name="code"id="code"/></br>
+	
+	<label for="complement">Complément</label>
+	<input type="text" placeholder="Bâtiment, résidence, numéro appt" size="30" name="complement"id="complement"/></br>
+	
+</fieldset>
+
+
+	<button type="submit">Envoyer</button>
+
+</form>
+
+    <!-- Pied de page -->
+    <footer>
+        <h2>Contacts</h2>
+        <p>E-mail : optionweb@gmail.com</p>
+        <p>Téléphone : +33xxxxxxxxx</p>
+    </footer>
+	
+</body>
+</html>
