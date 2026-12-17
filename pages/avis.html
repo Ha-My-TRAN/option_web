@@ -16,8 +16,8 @@
             <div class="dropdown">
                 <a href="#">Produits ▾ </a>
                 <div class="dropdown-content">
-                    <a href="produit1.html">Produits 1</a>
-                    <a href="produit2.html">Produits 2</a>
+                    <a href="produit1.html">Produit 1</a>
+                    <a href="produit2.html">Produit 2</a>
                 </div>
             </div>
             <a href="avis.html">Avis</a>
@@ -50,8 +50,154 @@
 
             <label for="telephone">Numéro de téléphone :</label>
             <input class="champ" type="tel" name="telephone" id="telephone" placeholder="+33 x xx xx xx xx">
-
         </section>
+
+        <!-- Evaluation des produits -->
+        <section class="partie-avis">
+            <h2>2. Votre satisfaction</h2>
+            <p>
+                Évaluez uniquement le ou les produits que vous avez utilisés.
+            </p>
+
+            <p class="legende"><i>
+                1 étoile : Très insatisfait
+                <br>
+                5 étoiles : Très satisfait
+            </i></p>
+
+            <div class="evaluations">
+                <!-- Produit 1 -->
+                <div class="evaluation-produit">
+                    <h3>Produit 1</h3>
+                    <div class="evaluation">
+                        <h4>Qualité du produit</h4>
+                        <label><input type="radio" name="qualite_p1" value="1"> ★</label>
+                        <label><input type="radio" name="qualite_p1" value="2"> ★★</label>
+                        <label><input type="radio" name="qualite_p1" value="3"> ★★★</label>
+                        <label><input type="radio" name="qualite_p1" value="4"> ★★★★</label>
+                        <label><input type="radio" name="qualite_p1" value="5"> ★★★★★</label>
+                    </div>
+
+                    <div class="evaluation">
+                        <h4>Facilité d'utilisation</h4>
+                        <label><input type="radio" name="utilisation_p1" value="1"> ★</label>
+                        <label><input type="radio" name="utilisation_p1" value="2"> ★★</label>
+                        <label><input type="radio" name="utilisation_p1" value="3"> ★★★</label>
+                        <label><input type="radio" name="utilisation_p1" value="4"> ★★★★</label>
+                        <label><input type="radio" name="utilisation_p1" value="5"> ★★★★★</label>
+                    </div>
+
+                    <div class="evaluation">
+                        <h4>Rapport qualité-prix</h4>
+                        <label><input type="radio" name="prix_p1" value="1"> ★</label>
+                        <label><input type="radio" name="prix_p1" value="2"> ★★</label>
+                        <label><input type="radio" name="prix_p1" value="3"> ★★★</label>
+                        <label><input type="radio" name="prix_p1" value="4"> ★★★★</label>
+                        <label><input type="radio" name="prix_p1" value="5"> ★★★★★</label>
+                    </div>
+
+                    <div class="evaluation">
+                        <h4>Satisfaction générale</h4>
+                        <label><input type="radio" name="satisfaction_p1" value="1"> ★</label>
+                        <label><input type="radio" name="satisfaction_p1" value="2"> ★★</label>
+                        <label><input type="radio" name="satisfaction_p1" value="3"> ★★★</label>
+                        <label><input type="radio" name="satisfaction_p1" value="4"> ★★★★</label>
+                        <label><input type="radio" name="satisfaction_p1" value="5"> ★★★★★</label>
+                    </div>
+
+                    <div class="recommandation">
+                        <h4>Recommanderiez-vous ce produit à votre entourage ?</h4>
+                        <label><input type="radio" name="recommandation_p1" value="oui">Oui</label>
+                        <label><input type="radio" name="recommandation_p1" value="non">Non</label>
+                    </div>
+
+                    <label for="raison_p1"><b>Pourquoi ?</b> <i>(facultatif)</i></label>
+                    <textarea class="champ" name="raison_p1" id="raison_p1" rows="3" placeholder="Expliquez votre réponse..."></textarea>
+                    
+                    <label for="commentaire_p1"><b>Commentaires</b> <i>(facultatif)</i></label>
+                    <textarea class="champ" name="commentaire_p1" id="commentaire_p1" rows="5" placeholder="Partagez votre expérience, vos remarques et vos suggestions..."></textarea>
+                </div>
+
+                <!-- Produit 2 -->
+                <div class="evaluation-produit">
+                    <h3>Produit 2</h3>
+                    <div class="evaluation">
+                        <h4>Qualité du produit</h4>
+                        <label><input type="radio" name="qualite_p2" value="1"> ★</label>
+                        <label><input type="radio" name="qualite_p2" value="2"> ★★</label>
+                        <label><input type="radio" name="qualite_p2" value="3"> ★★★</label>
+                        <label><input type="radio" name="qualite_p2" value="4"> ★★★★</label>
+                        <label><input type="radio" name="qualite_p2" value="5"> ★★★★★</label>
+                    </div>
+
+                    <div class="evaluation">
+                        <h4>Facilité d'utilisation</h4>
+                        <label><input type="radio" name="utilisation_p2" value="1"> ★</label>
+                        <label><input type="radio" name="utilisation_p2" value="2"> ★★</label>
+                        <label><input type="radio" name="utilisation_p2" value="3"> ★★★</label>
+                        <label><input type="radio" name="utilisation_p2" value="4"> ★★★★</label>
+                        <label><input type="radio" name="utilisation_p2" value="5"> ★★★★★</label>
+                    </div>
+
+                    <div class="evaluation">
+                        <h4>Rapport qualité-prix</h4>
+                        <label><input type="radio" name="prix_p2" value="1"> ★</label>
+                        <label><input type="radio" name="prix_p2" value="2"> ★★</label>
+                        <label><input type="radio" name="prix_p2" value="3"> ★★★</label>
+                        <label><input type="radio" name="prix_p2" value="4"> ★★★★</label>
+                        <label><input type="radio" name="prix_p2" value="5"> ★★★★★</label>
+                    </div>
+
+                    <div class="evaluation">
+                        <h4>Satisfaction générale</h4>
+                        <label><input type="radio" name="satisfaction_p2" value="1"> ★</label>
+                        <label><input type="radio" name="satisfaction_p2" value="2"> ★★</label>
+                        <label><input type="radio" name="satisfaction_p2" value="3"> ★★★</label>
+                        <label><input type="radio" name="satisfaction_p2" value="4"> ★★★★</label>
+                        <label><input type="radio" name="satisfaction_p2" value="5"> ★★★★★</label>
+                    </div>
+
+                    <div class="recommandation">
+                        <h4>Recommanderiez-vous ce produit à votre entourage ?</h4>
+                        <label><input type="radio" name="recommandation_p2" value="oui">Oui</label>
+                        <label><input type="radio" name="recommandation_p2" value="non">Non</label>
+                    </div>
+
+                    <label for="raison_p2"><b>Pourquoi ?</b> <i>(facultatif)</i></label>
+                    <textarea class="champ" name="raison_p2" id="raison_p2" rows="3" placeholder="Expliquez votre réponse..."></textarea>
+                    
+                    <label for="commentaire_p2"><b>Commentaires</b> <i>(facultatif)</i></label>
+                    <textarea class="champ" name="commentaire_p2" id="commentaire_p2" rows="5" placeholder="Partagez votre expérience, vos remarques et vos suggestions..."></textarea>
+                </div>
+            </div>
+        </section>
+
+        <!-- Nouveautes et promotions -->
+        <section class="partie-avis">
+            <h2>3. Restez informé(e)</h2>
+            <p>
+                Souhaitez-vous recevoir des informations sur nos nouveaux produits et nos offres promotionnelles ?
+            </p>
+
+            <div class="choix">
+                <input type="checkbox" name="promotion_email" id="promotion_email" value="oui">
+                <label for="promotion_email">Oui, par e-mail</label>
+            </div>
+
+            <div class="choix">
+                <input type="checkbox" name="promotion_sms" id="promotion_sms" value="oui">
+                <label for="promotion_sms">Oui, par SMS</label>
+            </div>
+
+            <p class="legende">
+                Si vous souhaitez recevoir nos offres, veuillez renseigner vos coordonnées.
+            </p>
+        </section>
+
+        <!-- Bouton d'envoi -->
+        <div class="envoi-avis">
+            <input type="submit" value="Envoyer mon avis" disabled>
+        </div>
     </form>
 
     <!-- Pied de page -->
@@ -62,5 +208,3 @@
     </footer>
 </body>
 </html>
-
-
