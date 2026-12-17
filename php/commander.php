@@ -113,6 +113,7 @@ if (count($erreurs) == 0) {
 
 
     $donnees = "";
+    $donnees = $donnees . "***NOUVELLE COMMANDE***\n";
     $donnees = $donnees . "Nom : " . $nom . "\n";
     $donnees = $donnees . "Prenom : " . $prenom . "\n";
     $donnees = $donnees . "Email : " . $email . "\n";
@@ -122,22 +123,39 @@ if (count($erreurs) == 0) {
     $donnees = $donnees . "Complement : " . $complement . "\n";
 
     if ($produit1_commande) {
-        $donnees = $donnees . "Produit 1 : Clip alimentaire - balance integree\n";
+        $donnees = $donnees . "1. Produit 1 : Clip alimentaire - balance integree\n";
         $donnees = $donnees . "Couleur : " . $couleur1 . "\n";
         $donnees = $donnees . "Quantite : " . $qte1 . "\n";
         $donnees = $donnees . "Prix : " . $total1 . " euros\n";
     }
 
     if ($produit2_commande) {
-        $donnees = $donnees . "Produit 2 : Brosse a dents intelligente\n";
+        $donnees = $donnees . "2. Produit 2 : Brosse a dents intelligente\n";
         $donnees = $donnees . "Couleur : " . $couleur2 . "\n";
         $donnees = $donnees . "Quantite : " . $qte2 . "\n";
         $donnees = $donnees . "Prix : " . $total2 . " euros\n";
     }
 
     $donnees = $donnees . "Total : " . $total . " euros\n\n";
-}
 
+    //Ouverture du fichier
+    $fichier = fopen("../txt/commander.txt", "a");
+
+    if ($fichier == false) {
+        $erreurs[] = "Impossible d'ouvrir le fichier des commandes.";
+    } else {
+        //Ecriture dans le fichier
+        $resultat = fwrite($fichier, $donnees);
+
+        //Fermeture du fichier
+        $fermeture = fclose($fichier);
+
+        //Verification de l'enregistrement
+        if ($resultat === false || $resultat != strlen($donnees) || $fermeture == false) {
+                $erreurs[] = "Impossible d'enregistrer votre commande.";
+            }
+    }    
+}
 
 ?>
 
