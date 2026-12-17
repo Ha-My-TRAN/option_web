@@ -1,0 +1,86 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #fff8fb;
+}
+
+.image-produit {
+    display: flex;
+    align-items: center;
+    margin-bottom: 25px;
+    padding: 20px;
+}
+
+.image-produit img {
+    width: 150px;
+    height: 200px;
+}
+
+.image-produit div {
+    margin-left:30px;
+}
+
+fieldset {
+	border : 1px solid #083C3E;
+	margin-bottom : 20px;
+	background-color:#F5F5F5;
+}
+
+legend {
+
+	font-size : 20px;
+	font-weight : bold;
+	color : #083C3E;
+}
+
+summary {
+	font-size : 15px;
+	color : #083C3E;
+	margin-bottom : 20px;
+}
+
+input {
+    margin-bottom: 15px;
+}
+
+select {
+	margin-bottom: 15px;
+}
+
+label {
+    display: inline-block;
+    width: 120px;
+}
+
+.prix {
+	font-size:25px;
+	font-weight:bold;
+}
+
+button {
+    background-color: #083C3E;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    cursor: pointer;
+	display:block;
+	margin : auto;
+	width: 100px;
+	height:35px;
+}
+
+
+hr {
+	border: 0;
+	border-top: 1px solid grey;
+    width:1100px;
+    margin: 20px;}
+
+.panier {
+    display: flex;
+    gap: 20px;
+}
+
+.panier fieldset {
+    width: 50%;
+}
