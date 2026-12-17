@@ -8,17 +8,17 @@
 
 /* Formulaire */
 .formulaire-avis {
-    max-width: 800px;
+    max-width: 1200px;
     margin: 40px auto;
-    padding: 20px;
+    padding: 30px;
+    background-color: white;
+    border: 1px solid #dddddd;
 }
 
 /* Style commun */
 .partie-avis {
-    background-color: white;
-    padding: 30px;
+    padding: 20px;
     margin-bottom: 20px;
-    border: 1px solid #DDDDDD;
 }
 
 .partie-avis h2 {
@@ -41,4 +41,84 @@
     box-sizing: border-box;
     font-family: Arial;
     font-size: 15px;
+}
+
+/* Evaluation des produits */
+/* Conteneur des deux produits */
+.evaluations {
+    text-align: center;
+}
+
+.evaluation-produit {
+    display: inline-block;
+    vertical-align: top;
+    width: 48%;
+    box-sizing: border-box;
+    background-color: #F5F5F5;
+    padding: 20px;
+    margin: 5px;
+    border: 1px solid #DDDDDD;
+    text-align: left;
+}
+
+.evaluation-produit h3 {
+    color: #1c484a;
+    text-align: center;
+}
+
+.evaluation-produit h4, .evaluation-produit label b {
+    color: #1c484a;
+    font-size: 16px;
+}
+
+/* Evaluation par etoiles */
+.evaluation {
+    margin: 25px 0;
+}
+
+.evaluation label {
+    display: inline-block;
+    color: #d6a128;
+    margin: 5px;
+    font-size: 18px;
+}
+
+/* Recommandation */
+.recommandation label {
+    display: inline-block;
+    margin: 5px 15px 5px 0;
+}
+
+/* Informations complementaires */
+.legende {
+    color: #666666;
+    font-size: 14px;
+}
+
+/* Nouveautes et promotions */
+.choix {
+    margin: 15px 0;
+}
+
+.choix label {
+    display: inline;
+    margin: 0;
+}
+
+/* Bouton d'envoi */
+.envoi-avis {
+    text-align: center;
+    padding: 20px;
+}
+
+.envoi-avis input {
+    background-color: #306568;
+    color: white;
+    border: none;
+    padding: 15px 40px;
+    font-size: 16px;
+}
+
+.envoi-avis input:hover {
+    background-color: #214d50;
 }
