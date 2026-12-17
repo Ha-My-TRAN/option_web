@@ -6,23 +6,28 @@
     padding: 40px;
 }
 
-/* Formulaire */
-.formulaire-avis {
-    max-width: 1200px;
+/* Style commun */
+.formulaire-avis, .resultat-avis {
     margin: 40px auto;
-    padding: 30px;
-    background-color: white;
     border: 1px solid #dddddd;
 }
 
-/* Style commun */
+.partie-avis h2, .evaluation-produit h3, .evaluation-produit h4, .evaluation-produit label b, .resultat-avis h1, .recapitulatif h2 {
+    color: #1c484a;
+}
+
+/* Formulaire */
+.formulaire-avis {
+    max-width: 1200px;
+    padding: 30px;
+}
+
 .partie-avis {
     padding: 20px;
     margin-bottom: 20px;
 }
 
 .partie-avis h2 {
-    color: #1c484a;
     border-bottom: 1px solid #306568;
     padding-bottom: 15px;
 }
@@ -37,14 +42,13 @@
     width: 100%;
     padding: 10px;
     margin-top: 8px;
-    border: 1px solid #DDDDDD;
+    border: 1px solid #dddddd;
     box-sizing: border-box;
     font-family: Arial;
     font-size: 15px;
 }
 
 /* Evaluation des produits */
-/* Conteneur des deux produits */
 .evaluations {
     text-align: center;
 }
@@ -54,21 +58,15 @@
     vertical-align: top;
     width: 48%;
     box-sizing: border-box;
-    background-color: #F5F5F5;
+    background-color: #f5f5f5;
     padding: 20px;
     margin: 5px;
-    border: 1px solid #DDDDDD;
+    border: 1px solid #dddddd;
     text-align: left;
 }
 
 .evaluation-produit h3 {
-    color: #1c484a;
     text-align: center;
-}
-
-.evaluation-produit h4, .evaluation-produit label b {
-    color: #1c484a;
-    font-size: 16px;
 }
 
 /* Evaluation par etoiles */
@@ -105,20 +103,78 @@
     margin: 0;
 }
 
-/* Bouton d'envoi */
+/* Bouton d'envoi et boutons de navigation */
+.envoi-avis input, .boutons-resultat a {
+    background-color: #306568;
+    color: white;
+}
+
+.envoi-avis input:hover, .boutons-resultat a:hover {
+    background-color: #214d50;
+}
+
 .envoi-avis {
     text-align: center;
     padding: 20px;
 }
 
 .envoi-avis input {
-    background-color: #306568;
-    color: white;
     border: none;
     padding: 15px 40px;
     font-size: 16px;
 }
 
-.envoi-avis input:hover {
-    background-color: #214d50;
+/* Page de resultat */
+.resultat-avis {
+    max-width: 800px;
+    padding: 40px;
+    text-align: center;
+}
+
+/* Recapitulatif et liste des erreurs */
+.recapitulatif, .liste-erreurs {
+    background-color: #f5f5f5;
+    padding: 20px;
+    margin: 30px 0;
+}
+
+.note-produit {
+    background-color: white;
+    padding: 20px;
+    margin: 15px 0;
+    border: 1px solid #dddddd;
+}
+
+.note-produit h3, .note-moyenne {
+    color: #306568;
+}
+
+.note-moyenne {
+    font-size: 30px;
+    font-weight: bold;
+}
+
+/* Messages d'erreur */
+.resultat-avis .titre-erreur, .liste-erreurs {
+    color: #a83232;
+}
+
+.liste-erreurs {
+    text-align: left;
+}
+
+.liste-erreurs li {
+    margin: 10px 0;
+}
+
+/* Boutons de navigation */
+.boutons-resultat {
+    margin-top: 30px;
+}
+
+.boutons-resultat a {
+    display: inline-block;
+    text-decoration: none;
+    padding: 15px 25px;
+    margin: 5px;
 }
