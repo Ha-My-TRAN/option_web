@@ -1,162 +1,139 @@
 <!DOCTYPE html>
 <html>
 
-<head> 
-	<meta charset="UTF-8">
+<head>
+    <meta charset="UTF-8">
     <title>Commander</title>
-	
-	<link rel="stylesheet" type="text/css"href="../css/style.css" >
-    <link rel="stylesheet" type="text/css" href="../css/commander.css" >
 
-	
+    <link rel="stylesheet" type="text/css" href="../css/style.css">
+    <link rel="stylesheet" type="text/css" href="../css/commander.css">
 </head>
 
-
 <body>
-<form method="post" action="../php/commander.php">
-
     <!-- Menu de navigation -->
     <header>
         <nav class="nav-bar">
             <a href="index.html">Home</a>
             <div class="dropdown">
-                <a href="#">Produits ▾ </a>
+                <a href="#">Produits ▾</a>
                 <div class="dropdown-content">
                     <a href="produit1.html">Produit 1</a>
                     <a href="produit2.html">Produit 2</a>
                 </div>
             </div>
+
             <a href="commander.html">Commander</a>
+            <a href="avis.html">Avis</a>
         </nav>
     </header>
 
-<!--PARTIE COMMANDE CHOIX PRODUITS-->
+    <!-- Introduction -->
+    <section class="intro-commande">
+        <h1>Passez votre commande</h1>
+        <p>Choisissez vos produits et renseignez vos informations de livraison.</p>
+    </section>
 
-<div class="panier">
+    <!-- Formulaire de commande -->
+    <form class="formulaire-commande" method="post" action="../php/commander.php">
+        <!-- Choix des produits -->
+        <section class="partie-commande">
+            <h2>1. Choix des produits</h2>
+            <p>Sélectionnez la couleur et la quantité souhaitées pour chaque produit.</p>
+            <div class="produits-commande">
 
-		<fieldset> 
+                <!-- Produit 1 -->
+                <div class="produit-commande">
+                    <h3>Clip alimentaire - balance intégrée</h3>
+                    <img src="../images/produit1_accueil.jpg" alt="produit1_accueil">
+                    <p>Une solution pratique pour fermer vos emballages alimentaires.</p>
 
-				<!--PRODUIT N1-->
-				<legend>Produit 1</legend>
+                    <p class="prix">12.99 €</p>
 
+                    <label for="couleur1">Couleur souhaitée</label>
 
-					<section class=image-produit>
-						<img src="Produit.png" alt="P1">
-						<div>
-						<h3>Produit 1</h3>
-						<p>Je suis le produit je suis le produit je suis le produit</p>
-						<p class="prix">0$</p>
-						
-	
-							<details>
-							<summary>Couleurs disponibles</summary>
-							
-								<select name="couleur1">
-									<option value="Vert">Vert</option>
-									<option value="Rose">Rose</option>
-									<option value="Beige">Beige</option>
-								</select>
-							</details>
-	
-	
-							<label><b>Quantité souhaitée</b> </label>
-							<select name="qte1" id="qte1">
-								<optgroup label="Quantité souhaitée">
-									<option value ="1">1</option>
-									<option value ="2">2</option>
-									<option value ="3">3</option>
-									<option value ="4">4</option>
-									<option value ="5">5</option>
-									
-							</select>
-							</div>
-					</section>
-					
-</fieldset>
+                    <select class="champ" name="couleur1" id="couleur1">
+                        <option value="Noir">Noir</option>
+                        <option value="Blanc">Blanc</option>
+                        <option value="Rose">Rose</option>
+                    </select>
 
+                    <label for="qte1">Quantité souhaitée</label>
 
-		<fieldset> 
+                    <select class="champ" name="qte1" id="qte1">
+                        <option value="0">0</option>
+                        <option value="1">1</option>
+                        <option value="2">2</option>
+                        <option value="3">3</option>
+                        <option value="4">4</option>
+                        <option value="5">5</option>
+                    </select>
+                </div>
 
-				<!--PRODUIT N2-->
-				<legend>Produit 2</legend>
+                <!-- Produit 2 -->
+                <div class="produit-commande">
+                    <h3>Brosse à dents intelligente</h3>
+                    <img src="../images/produit2_accueil.jpg" alt="produit2_accueil">
+                    <p>Une brosse à dents qui identifie les zones de plaque dentaire.</p>
 
+                    <p class="prix">19.99 €</p>
 
-					<section class=image-produit>
-						<img src="Produit.png" alt="P1">
-						<div>
-						<h3>Produit 2</h3>
-						<p class="description_c">Je suis le produit je suis le produit je suis le produit</p>
-						<p class="prix">0$</p>
-						
-	
-							<details>
-							<summary>Couleurs disponibles</summary>
-							
-								<select name="couleur2">
-									<option value="Vert">Vert</option>
-									<option value="Rose">Rose</option>
-									<option value="Beige">Beige</option>
-								</select>
-							</details>
-	
-	
-							<label><b>Quantité souhaitée</b> </label>
-							<select name="qte2" id="qte2">
-								<optgroup label="Quantité souhaitée">
-									<option value ="1">1</option>
-									<option value ="2">2</option>
-									<option value ="3">3</option>
-									<option value ="4">4</option>
-									<option value ="5">5</option>
-									
-							</select>
-							</div>
-					</section>
-				
-</fieldset>
-</div>
+                    <label for="couleur2">Couleur souhaitée</label>
 
-<!--PARTIE INFOS CLIENTS-->
+                    <select class="champ" name="couleur2" id="couleur2">
+                        <option value="Noir">Noir</option>
+                        <option value="Blanc">Blanc</option>
+                        <option value="Bleu">Bleu pastel</option>
+                    </select>
 
-<fieldset>
+                    <label for="qte2">Quantité souhaitée</label>
+                    <select class="champ" name="qte2" id="qte2">
+                        <option value="0">0</option>
+                        <option value="1">1</option>
+                        <option value="2">2</option>
+                        <option value="3">3</option>
+                        <option value="4">4</option>
+                        <option value="5">5</option>
+                    </select>
+                </div>
 
-<legend>Informations de livraison</legend>
+            </div>
 
-	<p class="infos"><i>Identité et contact</i></p>
-	<label for="pseudo">Nom</label>
-	<input type="text" placeholder="Votre nom" name="pseudo" id="pseudo"/></br>
-	
-	<label for="prenom">Prénom(s)</label>
-	<input type="text" placeholder="Votre prénom" name="prenom" id="prenom"/></br>
-	
-	<label for="email">Email</label>
-	<input type="email" placeholder ="monadresse@web.com" name="mail"id="email"/></br>
-	
-	<label for="contact">Téléphone</label>
-	<input type="contact" placeholder="06 xx xx xx xx" name="contact" id="contact"/></br>
-	
-	
-	
-	<hr> </hr>
-	
-	
-	
-	<p class="infos"><i>Lieu de livraison</i></p>
-	<label for="add">Adresse de livraison</label>
-	<input type="text" placeholder="7 rue des ProjetsWeb" name="add"id="add"/>
-	
-	<label for="code">Code postal</label>
-	<input type="text" placeholder="00000" name="code"id="code"/></br>
-	
-	<label for="complement">Complément</label>
-	<input type="text" placeholder="Bâtiment, résidence, numéro appt" size="30" name="complement"id="complement"/></br>
-	
-</fieldset>
+        </section>
 
+        <!-- Informations de livraison -->
+        <section class="partie-commande">
+            <h2>2. Informations de livraison</h2>
+            <h3>Identité et contact</h3>
 
-	<button type="submit">Envoyer</button>
+            <label for="pseudo">Nom</label>
+            <input class="champ" type="text" name="pseudo" id="pseudo" placeholder="Votre nom" required>
 
-</form>
+            <label for="prenom">Prénom(s)</label>
+            <input class="champ" type="text" name="prenom" id="prenom" placeholder="Votre prénom" required>
+
+            <label for="email">Adresse e-mail</label>
+            <input class="champ" type="email" name="mail" id="email" placeholder="monadresse@web.com" required>
+
+            <label for="contact">Téléphone</label>
+            <input class="champ" type="tel" name="contact" id="contact" placeholder="06 xx xx xx xx" required>
+
+            <h3>Lieu de livraison</h3>
+            <label for="add">Adresse de livraison</label>
+            <input class="champ" type="text" name="add" id="add" placeholder="7 rue des ProjetsWeb" required>
+
+            <label for="code">Code postal</label>
+            <input class="champ" type="text" name="code" id="code" placeholder="00000" required>
+
+            <label for="complement">Complément (facultatif)</label>
+            <input class="champ" type="text" name="complement" id="complement" placeholder="Bâtiment, résidence, numéro d'appartement">
+        </section>
+
+        <!-- Bouton d'envoi -->
+        <div class="envoi-commande">
+            <input type="submit" value="Envoyer ma commande">
+        </div>
+
+    </form>
 
     <!-- Pied de page -->
     <footer>
@@ -164,6 +141,7 @@
         <p>E-mail : optionweb@gmail.com</p>
         <p>Téléphone : +33xxxxxxxxx</p>
     </footer>
-	
+
 </body>
 </html>
+    
