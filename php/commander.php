@@ -138,7 +138,6 @@ if (count($erreurs) == 0) {
     $donnees = $donnees . "Total : " . $total . " euros\n\n";
 }
 
-}
 
 ?>
 
