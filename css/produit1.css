@@ -64,6 +64,7 @@ button {
     border: none;
     padding: 20px 15px;
     cursor: pointer;
+	marging-bottom: 20px;
 }
 
 .couleur {
