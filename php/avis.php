@@ -116,6 +116,73 @@
             $moyenne_p2 = calculerMoyenne( $qualite_p2, $utilisation_p2, $prix_p2, $satisfaction_p2);
         }
     }
+
+    //Enregistrement des donnees
+    if (count($erreurs) == 0) {
+        //Construction de la chaine
+        $donnees = "";
+        $donnees = $donnees . "***NOUVEL AVIS***\n";
+        $donnees = $donnees . "1. INFORMATIONS PERSONNELLES\n";
+        $donnees = $donnees . "Nom : " . $nom . "\n";
+        $donnees = $donnees . "Email : " . $email . "\n";
+        $donnees = $donnees . "Téléphone : " . $telephone . "\n\n";
+
+        //Evaluation du produit 1
+        if ($produit1_evalue) {
+            $donnees = $donnees . "2. PRODUIT 1 : ZIP ALIMENTAIRE\n";
+            $donnees = $donnees . "Qualité : " . $qualite_p1 . "/5\n";
+            $donnees = $donnees . "Facilité d'utilisation : " . $utilisation_p1 . "/5\n";
+            $donnees = $donnees . "Rapport qualité-prix : " . $prix_p1 . "/5\n";
+            $donnees = $donnees . "Satisfaction générale : " . $satisfaction_p1 . "/5\n";
+            $donnees = $donnees . "Moyenne : " . $moyenne_p1 . "/5\n";
+            $donnees = $donnees . "Recommandation : " . $recommandation_p1 . "\n";
+            $donnees = $donnees . "Raison : " . $raison_p1 . "\n";
+            $donnees = $donnees . "Commentaire : " . $commentaire_p1 . "\n\n";
+        }
+
+        //Evaluation du produit 2
+        if ($produit2_evalue) {
+            $donnees = $donnees . "3. PRODUIT 2 : BROSSE A DENTS INTELLIGENTE\n";
+            $donnees = $donnees . "Qualité : " . $qualite_p2 . "/5\n";
+            $donnees = $donnees . "Facilité d'utilisation : " . $utilisation_p2 . "/5\n";
+            $donnees = $donnees . "Rapport qualité-prix : " . $prix_p2 . "/5\n";
+            $donnees = $donnees . "Satisfaction générale : " . $satisfaction_p2 . "/5\n";
+            $donnees = $donnees . "Moyenne : " . $moyenne_p2 . "/5\n";
+            $donnees = $donnees . "Recommandation : " . $recommandation_p2 . "\n";
+            $donnees = $donnees . "Raison : " . $raison_p2 . "\n";
+            $donnees = $donnees . "Commentaire : " . $commentaire_p2 . "\n\n";
+        }
+
+        //Nouveautes et promotions
+        $donnees = $donnees . "4. NOUVEAUTES ET PROMOTIONS\n";
+
+        if ($promotion_email == "oui") {
+            $donnees = $donnees . "Par e-mail : oui\n";
+        } else {
+            $donnees = $donnees . "Par e-mail : non\n";
+        }
+
+        if ($promotion_sms == "oui") {
+            $donnees = $donnees . "Par SMS : oui\n";
+        } else {
+            $donnees = $donnees . "Par SMS : non\n";
+        }
+        $donnees = $donnees . "\n\n";
+
+        //Ouverture du fichier
+        $fichier = fopen("../txt/avis.txt", "a");
+        if ($fichier == false) {
+            $erreurs[] = "Impossible d'ouvrir le fichier des avis.";
+        } else {
+            $resultat = fwrite($fichier, $donnees);
+
+            $fermeture = fclose($fichier);
+
+            if ($resultat === false || $resultat != strlen($donnees) || $fermeture == false) {
+                $erreurs[] = "Impossible d'enregistrer votre avis.";
+            }
+        }
+    }
 ?>
 
 <!DOCTYPE html>
