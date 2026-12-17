@@ -73,12 +73,13 @@ button {
     height: 25px;
     border-radius: 50%;
     margin-right: 10px;
+	border: 1px solid #333333;
 }
 
-.vert { background-color: #083C3E; }
-.rose { background-color: #FC4595; }
-.beige { background-color: #E8DCC8; }
 .noir { background-color: #222222; }
+.blanc { background-color: #FFFFFF; }
+.rose { background-color: #FDC1C5; }
+
 
 .description {
     max-width: 1000px;
