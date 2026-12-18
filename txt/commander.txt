@@ -16,3 +16,17 @@ Quantite : 1
 Prix : 19.99 euros
 Total : 45.97 euros
 
+***NOUVELLE COMMANDE***
+Nom : Ngân
+Prenom : 24040102
+Email : 24040102@vnu.edu.vn
+Telephone : 0931872387
+Adresse : 2 rue shoppe
+Code postal : 91500
+Complement : 
+1. Produit 1 : Clip alimentaire - balance integree
+Couleur : Blanc
+Quantite : 5
+Prix : 64.95 euros
+Total : 64.95 euros
+

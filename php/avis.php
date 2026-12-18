@@ -129,7 +129,7 @@
 
         //Evaluation du produit 1
         if ($produit1_evalue) {
-            $donnees = $donnees . "2. PRODUIT 1 : ZIP ALIMENTAIRE\n";
+            $donnees = $donnees . "2. PRODUIT 1 : CLIP ALIMENTAIRE - BALANCE INTEGREE\n";
             $donnees = $donnees . "Qualité : " . $qualite_p1 . "/5\n";
             $donnees = $donnees . "Facilité d'utilisation : " . $utilisation_p1 . "/5\n";
             $donnees = $donnees . "Rapport qualité-prix : " . $prix_p1 . "/5\n";
