@@ -1,0 +1,18 @@
+***NOUVELLE COMMANDE***
+Nom : Marie
+Prenom : mimi
+Email : marie@gmail.com
+Telephone : 0931872387
+Adresse : 2 rue shoppe
+Code postal : 91500
+Complement : 
+1. Produit 1 : Clip alimentaire - balance integree
+Couleur : Rose
+Quantite : 2
+Prix : 25.98 euros
+2. Produit 2 : Brosse a dents intelligente
+Couleur : Blanc
+Quantite : 1
+Prix : 19.99 euros
+Total : 45.97 euros
+

@@ -1,0 +1,52 @@
+***NOUVEL AVIS***
+1. INFORMATIONS PERSONNELLES
+Nom : 
+Email : marie@gmail.com
+Téléphone : 
+
+2. PRODUIT 1 : ZIP ALIMENTAIRE
+Qualité : 5/5
+Facilité d'utilisation : 4/5
+Rapport qualité-prix : 5/5
+Satisfaction générale : 3/5
+Moyenne : 4.25/5
+Recommandation : non
+Raison : 
+Commentaire : 
+
+4. NOUVEAUTES ET PROMOTIONS
+Par e-mail : oui
+Par SMS : non
+
+
+***NOUVEL AVIS***
+1. INFORMATIONS PERSONNELLES
+Nom : Alien
+Email : 
+Téléphone : 
+
+2. PRODUIT 1 : ZIP ALIMENTAIRE
+Qualité : 3/5
+Facilité d'utilisation : 5/5
+Rapport qualité-prix : 4/5
+Satisfaction générale : 5/5
+Moyenne : 4.25/5
+Recommandation : non
+Raison : 
+Commentaire : 
+
+3. PRODUIT 2 : BROSSE A DENTS INTELLIGENTE
+Qualité : 2/5
+Facilité d'utilisation : 3/5
+Rapport qualité-prix : 2/5
+Satisfaction générale : 2/5
+Moyenne : 2.25/5
+Recommandation : oui
+Raison : 
+Commentaire : 
+
+4. NOUVEAUTES ET PROMOTIONS
+Par e-mail : non
+Par SMS : non
+
+
